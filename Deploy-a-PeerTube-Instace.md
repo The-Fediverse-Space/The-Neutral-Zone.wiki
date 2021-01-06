@@ -4,11 +4,11 @@ In our Fediverse Space, we have chosen to deploy our instances using a Digital O
 
 ## Requirements
 * Digital Ocean Droplet [Digital Ocean](https://digitalocean.com)
- - Debian 10.x server
- - 1M Memory (Min)
- - 25GB Internal Storage (Min)
- - Both IPV4/IPV6 IP Addresses 
- - Blockchain Bank DNS [Blockchain Bank](https://blockchainbank.group)
+ * Debian 10.x server
+ * 1M Memory (Min)
+ * 25GB Internal Storage (Min)
+ * Both IPV4/IPV6 IP Addresses 
+ * Blockchain Bank DNS [Blockchain Bank](https://blockchainbank.group)
 * YunoHost server [YunoHost](https://yunohost.org)
 * Peertube App [Peertube App on YunoHost](https://install-app.yunohost.org/?app=peertube)
 
